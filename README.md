@@ -85,7 +85,7 @@ other dive in the series moved within weeks. This one couldn't for three months:
 and llama-index's OpenAI integration required `openai<3.0.0`, so asking for the current
 SDK alongside them was a resolver error, not a warning. When they finally lifted the bound
 on 2026-11-26, instructor capped it at 3.3.0, so this dive runs a 3.x that was already
-57 releases behind. The framework you adopt owns the upgrade schedule of everything
+57 minor versions behind. The framework you adopt owns the upgrade schedule of everything
 underneath it, and you find that out on the day you want to upgrade rather than the day
 you adopt. Nothing in chapter 1's verdict changes. It's just worth seeing the bill
 itemised, because "we'll upgrade later" is the assumption a pinned framework quietly
