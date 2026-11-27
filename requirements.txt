@@ -15,9 +15,8 @@ orjson==3.12.0
 # llama-index-llms-openai 0.9. It's now on 3.x, but on 3.3.0, not the current
 # 3.60: instructor 1.17, still its newest release, caps openai there. This is
 # chapter 1's lesson arriving in the pin file: the framework you adopt owns the
-# upgrade schedule of everything underneath it. Chapters 1-6 were re-run on
-# these pins on 2026-11-26 with unchanged results; ch07's hand-rolled tracer was
-# too, but its Langfuse comparison needs the local server and wasn't re-run.
+# upgrade schedule of everything underneath it. All seven chapters were re-run
+# on these pins on 2026-11-26/27 with unchanged results.
 # ch02-instructor/with_tool.py still passes an httpx.Client; the request-count
 # hook fired on every call on openai 3.3.
 openai==3.3.0
@@ -50,6 +49,7 @@ langgraph==1.2.13
 langchain-openai==1.6.7
 # ch07: langfuse SDK (clean install; pip check OK). The SDK only sends
 # traces; the platform it talks to is self-hosted via docker (see ch07 README).
-# langfuse 5.x resolves alongside everything here, but the SDK talks to the
-# chapter's v4 server, so the move waits for a re-run of the ch07 comparison.
-langfuse==4.17.0
+# Moved from 4.17.0 to 5.2.0 on 2026-11-27 after the ch07 comparison ran
+# against the chapter's v4 server on both: 4 traces, and server-priced spend
+# within $0.000003 of the hand-rolled total on every run.
+langfuse==5.2.0
