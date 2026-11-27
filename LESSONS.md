@@ -243,3 +243,10 @@ generalize to any "should we adopt this framework?" decision: the answer is an
 experiment, and the experiment is only honest if you hold everything but the
 tool still, refuse to let the tool's absence or its vocabulary stand in for a
 result, and name what it adds down to the digit.*
+
+**Update, 2026-11-26.** The veto lasted three months and then changed hands. litellm
+1.111 and llama-index-llms-openai 0.9 lifted the `openai<3` bound, and the next blocker
+was a library nobody had suspected: instructor 1.17, its newest release, caps `openai` at
+3.3.0. So the dive moved to 3.x and still couldn't take the current release. Finding
+which package held the cap took dropping each pin from a dry run in turn, about a
+minute of `uv pip compile`, which no amount of reading changelogs would have shown.
