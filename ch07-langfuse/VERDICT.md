@@ -5,6 +5,10 @@ Written from real runs on 2026-07-16 against a **self-hosted Langfuse v3.217**
 calls gpt-4o-mini so traces carry real tokens, latency, and cost. Reproduce
 with the stack up: `secrun python ch07-langfuse/compare.py`.
 
+> **Version note (2026-11-27).** Re-run on the Langfuse v4 server with SDK 5.2.0 and
+> openai 3.3.0: four traces, server-priced spend $0.000078 against the hand-rolled
+> $0.000076. The shape of every finding below held.
+
 > **Model note (2026-08-08).** These numbers were measured on `gpt-4o-mini`,
 > which was this repo's default at the time. The code has since moved to
 > `gpt-5.4-nano` and then, when nano was deprecated, to `gpt-6-luna` (with
